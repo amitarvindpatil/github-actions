@@ -223,17 +223,3 @@ A job-level `permissions` block overrides the workflow-level setting for that jo
 
 For AWS deployments, `id-token: write` permits requesting an OIDC token; **AWS access is separately governed by the IAM role trust policy and permission policies**.
 
-## 8. Quick Interview Revision
-
-1. **CI:** Automatically build, check, and test code changes.
-2. **Continuous Delivery:** Keep validated changes ready for release, potentially with approval.
-3. **Continuous Deployment:** Automatically release validated changes.
-4. **Workflow:** Overall automation definition.
-5. **Job:** Steps executed on one runner.
-6. **Step:** Individual operation within a job.
-7. **Action:** Reusable component used by a step.
-8. **Event vs trigger:** Event is what happened; trigger is the `on:` rule that starts the workflow.
-9. **`needs`:** Controls dependencies between jobs.
-10. **Runner:** Execution machine; GitHub-hosted or self-hosted.
-11. **`permissions`:** Limits `GITHUB_TOKEN` capabilities according to least privilege.
-
