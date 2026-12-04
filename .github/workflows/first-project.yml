@@ -6,7 +6,7 @@ on:
 
 jobs:
     build:
-        runs-on: ubutu-latest
+        runs-on: ubuntu-latest
         steps:
             - name: checkout code
               uses: actions/checkout@v4
