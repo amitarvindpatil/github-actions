@@ -24,6 +24,6 @@ jobs:
             - name: black check
               run: |
                 black --check .
-            - name: : Run unit Tests
+            - name: Run unit Tests
               run: pytest -v
                 
