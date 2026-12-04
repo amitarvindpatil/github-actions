@@ -1,1 +1,26 @@
 name:  First CI/CD Project
+on:
+    push:
+        branches:
+            - main
+
+jobs:
+    build:
+        runs-on: ubutu-latest
+        steps:
+            - name: checkout code
+              uses: actions/checkout@v4
+            
+            - name: setup python
+              uses: actions/setup-python@v4
+              with:
+                python-version: 3.14
+                
+            - name: install dependencies
+              run: |
+                python -m pip install --upgrade pip
+                pip install -r requirements.txt
+            
+            - name: black check
+              run: |
+                black --check .
