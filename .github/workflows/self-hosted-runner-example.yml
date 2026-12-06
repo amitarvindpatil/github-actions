@@ -1,7 +1,9 @@
 name: AWS EC2 Self Hosted Runner
 
 on:
-  workflow_dispatch:
+    push:
+        branches:
+            - main
 
 jobs:
   test:
