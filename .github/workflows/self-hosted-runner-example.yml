@@ -11,7 +11,6 @@ jobs:
       - self-hosted
       - linux
       - x64
-      - aws-ec2
 
     permissions:
       contents: read
