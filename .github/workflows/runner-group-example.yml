@@ -1,0 +1,19 @@
+name: Runner Group Example
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  deploy:
+    runs-on:
+      group: Prod-Runners
+      labels: linux
+
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+
+      - name: Deploy Application
+        run: echo "Deploying application"
