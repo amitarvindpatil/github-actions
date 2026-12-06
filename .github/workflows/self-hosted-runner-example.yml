@@ -1,0 +1,39 @@
+name: AWS EC2 Self Hosted Runner
+
+on:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on:
+      - self-hosted
+      - linux
+      - x64
+      - aws-ec2
+
+    permissions:
+      contents: read
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Check Runner Details
+        run: |
+          echo "Runner hostname:"
+          hostname
+
+          echo "Operating System:"
+          cat /etc/os-release
+
+          echo "Current User:"
+          whoami
+
+          echo "Working Directory:"
+          pwd
+
+      - name: Check Git
+        run: git --version
+
+      - name: Test Runner
+        run: echo "GitHub Actions is running on AWS EC2"
