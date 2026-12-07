@@ -18,7 +18,7 @@ resource "aws_s3_bucket" "demo" {
 
   tags = {
     Name        = "GitHub-Actions-Terraform-Lab-232323"
-    Environment = "Test"
+    Environment = "Testing"
     ManagedBy   = "Terraform"
   }
 }
